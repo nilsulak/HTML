@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selector kullanımı</title>
+   <style>
+    *{
+        font-size: 40px;
+    }
+    p{ 
+        color:red
+    }
+  
+   #blue{
+    color:blue
+   } 
+   .yellow{
+    color: yellow;
+   }
+   h1,h2,h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-erif;
+   }
+   h1  strong
+    {
+        color:purple;
+    }
+    ol #gri{
+        color:gray;
+    }
+    ol #gri:hover{
+        color:brown;
+    }
+    </style>
+</head>
+<body>
+    <p class="yellow">Lorem ipsum dolor sit amet consectetur.</p>
+    <p class="yellow">Lorem ipsum dolor sit amet consectetur.</p>
+    <p class="blue">Lorem ipsum dolor sit amet consectetur.</p>
+    <h1 class="yellow">Lorem ipsum dolor sit amet consectetur.</h1>
+    <h1>Lorem <strong>ipsum </strong>dolor sit amet consectetur.</h1>
+    <h2>Lorem ipsum dolor sit amet consectetur.</h1>
+    <h3>Lorem ipsum dolor sit amet consectetur.</h1>
+
+
+
+    <ol>
+        <li class="yellow">deneme</li>
+        <li id="gri">deneme2</li>
+    </ol>
+</body>
+</html>
